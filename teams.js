@@ -23,14 +23,14 @@
 var VSAP_TEAMS = {
 
   // ↓ 追加例。使うときは各行の先頭の「// 」を消す（2チーム目以降は先頭に , を付ける）
-  // "sample-vbc": {
-  //   name: "サンプルVBC",
-  //   area: "滋賀県彦根市",
-  //   email: "sample@example.com",
-  //   instagram: "sample_vbc",
-  //   url: "",
-  //   memo: "",
-  //   active: true
-  // }
+   "sample-vbc": {
+     name: "サンプルVBC",
+     area: "滋賀県彦根市",
+     email: "sample@example.com",
+     instagram: "sample_vbc",
+     url: "",
+     memo: "",
+     active: true
+   }
 
 };
